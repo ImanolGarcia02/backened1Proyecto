@@ -1,0 +1,15 @@
+<%- include("templates/encabezado.ejs", {titulo:"Editar contacto"}) %>
+<form action="/editarContacto" id="formulario" method="POST">
+<input type="hidden" name="id" id="id" value="<%= contactoBD._id %>">
+<div class="mb-3">
+  <label for="exampleFormControlTextarea1" class="form-label">Nombre</label>
+  <textarea class="form-control" name="nombre" id="exampleFormControlTextarea1" rows="3"><%= contactoBD.nombre %></textarea>
+</div>
+<div class="mb-3">
+  <label for="exampleFormControlTextarea1" class="form-label">Edad</label>
+  <textarea class="form-control" name="edad" id="exampleFormControlTextarea1" rows="3"><%= contactoBD.edad %></textarea>
+
+</div>
+<button type="submit" class="btn">Actualizar datos</button>
+</form>
+<%- include("templates/pie.ejs") %>

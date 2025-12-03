@@ -1,0 +1,17 @@
+<%- include("templates/encabezado.ejs", {titulo: "Contactanos"}) -%>
+<form action="/contacto" id="formulario" method="POST">
+
+<div class="mb-3">
+  <label for="exampleFormControlTextarea1" class="form-label">Nombre</label>
+  <textarea class="form-control" name="nombre" id="exampleFormControlTextarea1" rows="3"></textarea>
+</div>
+<div class="mb-3">
+  <label for="exampleFormControlTextarea1" class="form-label">Edad</label>
+  <textarea class="form-control" name="edad" id="exampleFormControlTextarea1" rows="3"></textarea>
+
+</div>
+<button type="submit" class="btn">Enviar datos</button>
+</form>
+<%- include("templates/pie.ejs") -%>
+
+
